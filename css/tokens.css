@@ -1,0 +1,56 @@
+:root {
+  --color-acento: #2F7D5B;
+  --color-proteina: #3B82A0;
+  --color-carbohidratos: #D9A441;
+  --color-grasas: #D97B66;
+  --color-exceso: #6B7A90;
+
+  --fondo-app: #FFFFFF;
+  --fondo-superficie: #F7F8FA;
+  --fondo-elevado: #FFFFFF;
+  --texto-principal: #14181F;
+  --texto-secundario: #525C6B;
+  --borde-suave: #E1E5EC;
+  --aviso-fondo: #F3F5F8;
+  --error-texto: #8A2C2C;
+
+  --espacio-xs: 8px;
+  --espacio-sm: 12px;
+  --espacio-md: 16px;
+  --espacio-lg: 24px;
+  --radio-sm: 10px;
+  --radio-md: 14px;
+  --radio-lg: 20px;
+
+  --tamano-base: 16px;
+  --tamano-titulo: 22px;
+  --tamano-subtitulo: 18px;
+  --tamano-pequeno: 14px;
+  --tamano-tactil-min: 44px;
+
+  --fuente-sistema: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo-app: #0E1116;
+    --fondo-superficie: #161B22;
+    --fondo-elevado: #1C222B;
+    --texto-principal: #F0F3F8;
+    --texto-secundario: #A3AEBE;
+    --borde-suave: #2A323E;
+    --aviso-fondo: #19202A;
+    --error-texto: #E28A8A;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
+    scroll-behavior: auto;
+  }
+}

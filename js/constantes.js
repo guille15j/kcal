@@ -1,0 +1,83 @@
+'use strict';
+
+export const CONSTANTES_APP = Object.freeze({
+  VERSION_APP: '0.2.0',
+  ZONA_HORARIA_DEFECTO: 'Europe/Madrid',
+  HORA_CORTE_DIA: 4,
+  PBKDF2_ITERACIONES_DEFECTO: 600000,
+  PBKDF2_HASH: 'SHA-256',
+  LONGITUD_SALT_BYTES: 16,
+  LONGITUD_IV_BYTES: 12,
+  LONGITUD_CLAVE_BITS: 256,
+  LONGITUD_RECUPERACION_BYTES: 16,
+  LONGITUD_MIN_CONTRASENA: 12,
+  MAX_BLOB_CHARS: 40000,
+  EDAD_MINIMA: 18,
+  EDAD_MAXIMA: 100,
+  ALTURA_MIN_CM: 120,
+  ALTURA_MAX_CM: 230,
+  PESO_MIN_KG: 30,
+  PESO_MAX_KG: 300,
+  IMC_BAJO_PESO: 18.5,
+  IMC_NORMAL_MAX: 24.9,
+  IMC_SOBREPESO_MAX: 29.9,
+  IMC_OBESIDAD_MIN: 30,
+  SUELO_KCAL_HOMBRE: 1500,
+  SUELO_KCAL_MUJER: 1200,
+  SUELO_TMB_FACTOR: 0.9,
+  DEFICIT_MAX_PORCENTAJE: 0.25,
+  DEFICIT_MAX_KCAL_DIA: 1000,
+  RITMO_PERDIDA_MAX_SEMANAL_PCT: 0.01,
+  KCAL_POR_KG_GRASA: 7700,
+  CAMBIO_PESO_BRUSCO_KG: 3,
+  VENTANA_CAMBIO_PESO_HORAS: 48,
+  DIAS_INGESTA_BAJA_CONSECUTIVOS: 3,
+  MIN_COMIDAS_DIA_INGESTA_BAJA: 2,
+  KCAL_PROTEINA_G: 4,
+  KCAL_CARBOHIDRATOS_G: 4,
+  KCAL_GRASAS_G: 9,
+  PROTEINA_G_POR_KG_OBJETIVO: 1.6,
+  PROTEINA_G_POR_KG_MANTENER: 1.2,
+  PROTEINA_G_POR_KG_MINIMO: 1.2,
+  PROTEINA_G_POR_KG_MAXIMO: 2.2,
+  GRASAS_PORCENTAJE_OBJETIVO: 0.25,
+  FACTORES_ACTIVIDAD: Object.freeze({
+    sedentario: 1.2,
+    ligero: 1.375,
+    moderado: 1.55,
+    alto: 1.725
+  }),
+  FRANJAS_COMIDA: Object.freeze([
+    'desayuno',
+    'almuerzo',
+    'comida',
+    'merienda',
+    'cena',
+    'otro'
+  ]),
+  ORIGENES_COMIDA: Object.freeze([
+    'foto',
+    'texto',
+    'foto_texto',
+    'etiqueta',
+    'biblioteca',
+    'manual'
+  ]),
+  CONFIANZAS_ESTIMACION: Object.freeze([
+    'alta',
+    'media',
+    'baja'
+  ]),
+  CONTRASENAS_COMUNES: Object.freeze([
+    '123456789012',
+    'password1234',
+    'contrasena12',
+    'qwertyuiop12',
+    '1234567890123',
+    'admin1234567',
+    'letmein12345',
+    'welcome12345',
+    'iloveyou1234',
+    'abc123456789'
+  ])
+});

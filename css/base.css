@@ -1,0 +1,60 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100dvh;
+  font-family: var(--fuente-sistema);
+  font-size: var(--tamano-base);
+  line-height: 1.45;
+  color: var(--texto-principal);
+  background-color: var(--fondo-app);
+  -webkit-text-size-adjust: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: max(16px, 1em);
+  color: inherit;
+}
+
+button {
+  min-height: var(--tamano-tactil-min);
+  min-width: var(--tamano-tactil-min);
+  cursor: pointer;
+  border: 1px solid var(--borde-suave);
+  border-radius: var(--radio-sm);
+  background-color: var(--fondo-superficie);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+input,
+select,
+textarea {
+  min-height: var(--tamano-tactil-min);
+  padding: 10px 12px;
+  border: 1px solid var(--borde-suave);
+  border-radius: var(--radio-sm);
+  background-color: var(--fondo-elevado);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-acento);
+  outline-offset: 2px;
+}
+
+.oculto {
+  display: none;
+}
